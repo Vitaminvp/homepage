@@ -209,7 +209,6 @@ module.exports = {
         {
           // The engagement above already states this role and employer.
           sameAsEngagement: true,
-          role: "Senior Full Stack Engineer",
           product: "Altrata",
           summary:
             "TypeScript, Node.js, AWS Lambda, AppSync GraphQL, DynamoDB, OpenSearch, AWS CDK, React, Next.js",
