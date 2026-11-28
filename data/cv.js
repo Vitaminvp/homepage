@@ -67,12 +67,12 @@ module.exports = {
     // filled in by the renderer, so no number here can drift from the intro.
     title: "Vitalii Ovcharenko &mdash; Senior Full Stack Engineer / Senior Frontend Engineer",
     description:
-      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web &mdash; React, TypeScript, Next.js App Router, GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch, AWS CDK, accessibility and test infrastructure.",
+      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web: React, TypeScript, Next.js App Router, GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch, AWS CDK, accessibility and test infrastructure.",
     subject: "Senior Full Stack Engineer / Senior Frontend Engineer CV",
     // {{experience}} is filled in by the renderer from dates.experienceStart,
     // so the years are counted in one place and never drift from the intro.
     ogDescription:
-      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web &mdash; nearly four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 25,000-commit Turborepo monorepo of 16 Next.js apps and 57 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and CDK infrastructure.",
+      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web, nearly four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 25,000-commit Turborepo monorepo of 16 Next.js apps and 57 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and CDK infrastructure.",
     themeColor: "#ffffff",
     tileColor: "#ffffff",
     accent: "midnightblue",
@@ -193,8 +193,8 @@ module.exports = {
 
   experience: {
     recent: {
-      period: "2026 &ndash; present",
-      role: "Full Stack Engineer",
+      period: "Oct 2026 &ndash; present",
+      role: "Senior Full Stack Engineer",
       // Euromoney People Intelligence rebranded as Altrata in 2022, and the
       // parent renamed itself Delinian. Naming both is what lets a recruiter
       // connect this line to the company they have heard of.
@@ -205,7 +205,7 @@ module.exports = {
         {
           // The engagement above already states this role and employer.
           sameAsEngagement: true,
-          role: "Full Stack Engineer",
+          role: "Senior Full Stack Engineer",
           product: "Altrata",
           summary:
             "TypeScript, Node.js, AWS Lambda, AppSync GraphQL, DynamoDB, OpenSearch, AWS CDK, React, Next.js",
@@ -289,7 +289,7 @@ module.exports = {
     past: [
       {
         kind: "job",
-        period: "2022 &ndash; 2026",
+        period: "Dec 2022 &ndash; Oct 2026",
         role: "Senior Frontend Engineer",
         employer: { name: "Altrata", url: "https://altrata.com/" },
         bullets: [
