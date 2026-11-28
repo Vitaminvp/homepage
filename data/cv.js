@@ -569,10 +569,10 @@ module.exports = {
     {
       title: "Core",
       items: [
-        { tag: "REACT" },
-        { tag: "TYPESCRIPT" },
-        { tag: "NODE.JS" },
-        { tag: "JAVASCRIPT" },
+        { tag: "React" },
+        { tag: "TypeScript" },
+        { tag: "Node.js" },
+        { tag: "JavaScript" },
         { tag: "Next.js (App Router, RSC)", className: "nowrap tag" },
         { tag: "GraphQL" },
         { tag: "AWS (Lambda, AppSync, CDK)", className: "nowrap tag" },
@@ -653,7 +653,6 @@ module.exports = {
         { tag: "CI/CD" },
         { tag: "LaunchDarkly" },
         { tag: "Datadog" },
-        { tag: "Git" },
         { tag: "Claude Code", className: "nowrap tag" },
         { tag: "GitHub Copilot", className: "nowrap tag" },
         { tag: "Cursor" },
