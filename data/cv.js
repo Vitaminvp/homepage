@@ -67,12 +67,12 @@ module.exports = {
     // filled in by the renderer, so no number here can drift from the intro.
     title: "Vitalii Ovcharenko &mdash; Senior Full Stack Engineer / Senior Frontend Engineer",
     description:
-      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web &mdash; React, TypeScript, Next.js App Router, GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch, AWS CDK, accessibility and test infrastructure.",
+      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web: React, TypeScript, Next.js App Router, GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch, AWS CDK, accessibility and test infrastructure.",
     subject: "Senior Full Stack Engineer / Senior Frontend Engineer CV",
     // {{experience}} is filled in by the renderer from dates.experienceStart,
     // so the years are counted in one place and never drift from the intro.
     ogDescription:
-      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web &mdash; nearly four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 25,000-commit Turborepo monorepo of 16 Next.js apps and 57 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and CDK infrastructure.",
+      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web, nearly four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 25,000-commit Turborepo monorepo of 16 Next.js apps and 57 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and CDK infrastructure.",
     themeColor: "#ffffff",
     tileColor: "#ffffff",
     accent: "midnightblue",
@@ -170,11 +170,15 @@ module.exports = {
     // the reader parse all three at once.
     statement: `Senior full-stack engineer, UK-based, with {{experience}}
                       building for the web, nearly four of them at
-                      <strong>Altrata</strong>. Front end: React, Next.js and
-                      TypeScript &mdash; architecture, data visualisation,
-                      performance. Back end: GraphQL APIs on AWS Lambda,
-                      DynamoDB, OpenSearch and CDK infrastructure. AI-assisted
-                      development throughout.`,
+                      <strong>Altrata</strong>, where an internal selection
+                      moved the role from front end to full stack in October
+                      2026. Took the web app's home page from 38 to 88 on
+                      mobile Lighthouse, then merged 87 pull requests across
+                      six backend services in ten weeks. Front end: React,
+                      Next.js and TypeScript, with architecture, data
+                      visualisation and performance. Back end: GraphQL APIs on
+                      AWS Lambda, DynamoDB, OpenSearch and CDK, with
+                      AI-assisted development throughout.`,
     // Kept behind the personal toggle: it is the character of the site, but on
     // a CV — and on the page a recruiter opens — it blurs the positioning.
     footnote: {
@@ -193,8 +197,8 @@ module.exports = {
 
   experience: {
     recent: {
-      period: "2026 &ndash; present",
-      role: "Full Stack Engineer",
+      period: "Oct 2026 &ndash; present",
+      role: "Senior Full Stack Engineer",
       // Euromoney People Intelligence rebranded as Altrata in 2022, and the
       // parent renamed itself Delinian. Naming both is what lets a recruiter
       // connect this line to the company they have heard of.
@@ -205,7 +209,6 @@ module.exports = {
         {
           // The engagement above already states this role and employer.
           sameAsEngagement: true,
-          role: "Full Stack Engineer",
           product: "Altrata",
           summary:
             "TypeScript, Node.js, AWS Lambda, AppSync GraphQL, DynamoDB, OpenSearch, AWS CDK, React, Next.js",
@@ -223,22 +226,29 @@ module.exports = {
             "nextjs",
           ],
           bullets: [
-            `Build GraphQL APIs on <strong>AWS Lambda and AppSync</strong> in
-                          Node.js and TypeScript, over DynamoDB, OpenSearch and
-                          Neo4j: search filters, exports and list sharing, with
+            `<strong>87 merged pull requests in six backend services</strong>
+                          since mid-September 2026: GraphQL APIs on AWS Lambda
+                          and AppSync in Node.js and TypeScript, over DynamoDB,
+                          OpenSearch and Neo4j.`,
+            `Shipped Editable Shared Lists <strong>end to end</strong>: 15 API
+                          and 28 web pull requests over five releases, with
                           authorisation enforced in the API.`,
-            `Deliver features <strong>end to end</strong>, from OpenSearch index
-                          mappings to the Next.js UI: moved advanced people
-                          search onto a new engine across four repositories.`,
-            `Infrastructure in <strong>AWS CDK</strong>: KMS-encrypted S3,
-                          per-account SFTP access, Aurora Serverless v2
-                          PostgreSQL, SQS queues on customer-managed keys.`,
-            `Run production releases across three backend services, 13 in four
-                          weeks, with Jest and a 559-scenario BDD acceptance
-                          suite as required merge checks.`,
-            `React and Next.js: retired the legacy chart estate, 103,000 lines
-                          removed, and took the home page from <strong>38 to 88
-                          on mobile Lighthouse</strong>.`,
+            `Moved advanced people search onto a new engine across four
+                          repositories, from OpenSearch index mappings to the
+                          Next.js UI.`,
+            `Found eight unencrypted queues where a security ticket listed
+                          four, and moved all of them to customer-managed
+                          <strong>KMS</strong> keys in production.`,
+            `Wrote <strong>AWS CDK</strong> stacks for Aurora Serverless v2
+                          PostgreSQL that pauses at zero (867 tests, 100%
+                          coverage), per-account SFTP access and KMS-encrypted
+                          S3.`,
+            {
+              exceptPrint: true,
+              html: `13 production releases in four weeks across three backend
+                          services, after making Jest and a 559-scenario BDD
+                          acceptance suite required merge checks.`,
+            },
           ],
         },
         {
@@ -255,7 +265,7 @@ module.exports = {
           // Stated now as what is actually taught, and it matches the stack the
           // rest of this CV claims.
           summary:
-            "Diversity-in-tech school; I teach React internals by building a React-like framework in plain JavaScript",
+            "Diversity-in-tech school; teach React internals by building a React-like framework in plain JavaScript",
           stack: [
             "typescript",
             "react",
@@ -289,19 +299,37 @@ module.exports = {
     past: [
       {
         kind: "job",
-        period: "2022 &ndash; 2026",
+        period: "Dec 2022 &ndash; Oct 2026",
         role: "Senior Frontend Engineer",
         employer: { name: "Altrata", url: "https://altrata.com/" },
         bullets: [
-          `Own <strong>pathfinder-charts</strong>, the package rendering
-                      relationship graphs across the web UI and generated
-                      reports, ~900 TypeScript files; re-engineered it from SVG
-                      to <strong>pure CSS</strong>. Also built the product's
-                      advanced search.`,
-          `Front-end architecture: the repo-wide <strong>fetch-seam</strong>
-                      data-layer convention, two shared packages, the design
-                      system; test estate on Vitest, Playwright and Chromatic;
-                      <strong>WCAG 2.1 AA</strong> enforced by axe-core in CI.`,
+          `<strong>531 merged pull requests in FY26</strong>, nearly a quarter
+                      of all developer merges in the monorepo; 2.5-hour median
+                      time to merge, none reverted (annual review: Exceeds
+                      Expectations).`,
+          `Took the home page from <strong>38 to 88 on mobile
+                      Lighthouse</strong>, LCP 7.3 s to 2.1 s, in an epic
+                      raised the evening the problem was found.`,
+          `Own <strong>pathfinder-charts</strong>, the ~900-file TypeScript
+                      package behind relationship graphs in the web UI and
+                      reports; rebuilt it from SVG to <strong>pure CSS</strong>
+                      and retired the legacy chart estate, 103,000 lines.`,
+          {
+            exceptPrint: true,
+            html: `Fixed a production-wide Pathfinder failure the day Customer Support
+                      reported it, then hardened every path-fetching utility
+                      and added 520 lines of regression tests.`,
+          },
+          `Set front-end architecture: the repo-wide
+                      <strong>fetch-seam</strong> data-layer convention, two
+                      shared packages, the design system; Vitest, Playwright
+                      and Chromatic tests; <strong>WCAG 2.1 AA</strong>
+                      enforced by axe-core in CI.`,
+          {
+            exceptPrint: true,
+            html: `Built the product's advanced search, writing most of its
+                      pull requests in 2024 and 2025.`,
+          },
           // The figures are the owner's own, for these three applications
           // either side of the August 2026 rollout. No tool is named: an
           // earlier version of this comment guessed one and guessed wrong.
@@ -310,18 +338,24 @@ module.exports = {
           // and LCP is the Core Web Vital a reader recognises. FCP (-33%)
           // says the same thing as TTFB, and the document-route cache figure
           // (-50%) is jargon on a CV — both are interview material instead.
-          `Next.js <strong>Cache Components</strong> (PPR) across three
-                      applications, route by route: <strong>TTFB down 50%, LCP
-                      down 20%</strong>, route compute down 40%.`,
-          `AI-assisted development: the repository-level
-                      <strong>AGENTS.md</strong>, production pull requests
-                      through <strong>Claude Code</strong>, an LLM feature
-                      prototyped on <strong>Vercel AI SDK v6</strong>.`,
+          `Cut <strong>TTFB 50% and LCP 20%</strong>, and route compute 40%,
+                      by rolling Next.js <strong>Cache Components</strong> (PPR)
+                      across three applications, route by route.`,
+          {
+            exceptPrint: true,
+            html: `Top contributor to the repo's agent docs, with an audit script in
+                      CI; ships production pull requests through
+                      <strong>Claude Code</strong> and prototyped an LLM feature
+                      on <strong>Vercel AI SDK v6</strong>.`,
+          },
           // Agile, stakeholders, incident response and Datadog are the
           // words UK senior specs ask for by name; each is true here, so
           // they belong in the sentence rather than in a keyword list.
-          `Features from technical discovery to production support and incident
+          {
+            exceptPrint: true,
+            html: `Features from technical discovery to production support and incident
                       response with Datadog, in an agile, cross-functional team.`,
+          },
           // The scale evidence. Screen only: a commit count is not an
           // achievement, and the printed page is worth more spent on what
           // was owned and delivered. Anyone who wants the measure of
@@ -395,7 +429,7 @@ module.exports = {
         },
         spaceAfterLogo: true,
         bullets: [
-          `Migrated a CoffeeScript\n                        <span class="emoji">☕</span> front end to React, Redux and\n                        Hooks over two years, against REST APIs &mdash; the\n                        longest engagement before Altrata`,
+          `Migrated a CoffeeScript\n                        <span class="emoji">☕</span> front end to React, Redux and\n                        Hooks over two years, against REST APIs; the\n                        longest engagement before Altrata`,
         ],
       },
       {
@@ -435,7 +469,7 @@ module.exports = {
           },
         },
         bullets: [
-          `Built, tested and deployed web applications\n                        <span class="emoji">🌽</span> end to end &mdash; ASP.NET,\n                        SQL, Leaflet and vanilla JavaScript`,
+          `Shipped web applications\n                        <span class="emoji">🌽</span> end to end, tested and deployed, in ASP.NET,\n                        SQL, Leaflet and vanilla JavaScript`,
         ],
       },
       {
@@ -453,7 +487,7 @@ module.exports = {
           },
         },
         bullets: [
-          "Built internal applications supporting a manufacturing\n                        process in PHP, MySQL, JavaScript, HTML and CSS",
+          "Wrote internal applications supporting a manufacturing\n                        process in PHP, MySQL, JavaScript, HTML and CSS",
           {
             exceptPrint: true,
             personal: true,
@@ -534,10 +568,10 @@ module.exports = {
     {
       title: "Core",
       items: [
-        { tag: "REACT" },
-        { tag: "TYPESCRIPT" },
-        { tag: "NODE.JS" },
-        { tag: "JAVASCRIPT" },
+        { tag: "React" },
+        { tag: "TypeScript" },
+        { tag: "Node.js" },
+        { tag: "JavaScript" },
         { tag: "Next.js (App Router, RSC)", className: "nowrap tag" },
         { tag: "GraphQL" },
         { tag: "AWS (Lambda, AppSync, CDK)", className: "nowrap tag" },
@@ -618,7 +652,6 @@ module.exports = {
         { tag: "CI/CD" },
         { tag: "LaunchDarkly" },
         { tag: "Datadog" },
-        { tag: "Git" },
         { tag: "Claude Code", className: "nowrap tag" },
         { tag: "GitHub Copilot", className: "nowrap tag" },
         { tag: "Cursor" },
