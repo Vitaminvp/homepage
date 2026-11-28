@@ -237,11 +237,15 @@
                     <p>
                       Senior full-stack engineer, UK-based, with <span id="experience">more than 9 years </span>
                       building for the web, nearly four of them at
-                      <strong>Altrata</strong>. Front end: React, Next.js and
-                      TypeScript &mdash; architecture, data visualisation,
-                      performance. Back end: GraphQL APIs on AWS Lambda,
-                      DynamoDB, OpenSearch and CDK infrastructure. AI-assisted
-                      development throughout.<strong style="margin-left: 0.0625em" class="except-print personal">*</strong>
+                      <strong>Altrata</strong>, where an internal selection
+                      moved the role from front end to full stack in October
+                      2026. Took the web app's home page from 38 to 88 on
+                      mobile Lighthouse, then merged 87 pull requests across
+                      six backend services in ten weeks. Front end: React,
+                      Next.js and TypeScript, with architecture, data
+                      visualisation and performance. Back end: GraphQL APIs on
+                      AWS Lambda, DynamoDB, OpenSearch and CDK, with
+                      AI-assisted development throughout.<strong style="margin-left: 0.0625em" class="except-print personal">*</strong>
                     </p>
                   </div>
                   <div class="sixteen wide column except-print personal">
@@ -298,22 +302,26 @@
                               <a rel="external" class="label" href="https://nextjs.org/" target="_blank">Next.js</a>
                             </div>
                           </li>
-                          <li>Build GraphQL APIs on <strong>AWS Lambda and AppSync</strong> in
-                          Node.js and TypeScript, over DynamoDB, OpenSearch and
-                          Neo4j: search filters, exports and list sharing, with
+                          <li><strong>87 merged pull requests in six backend services</strong>
+                          since mid-September 2026: GraphQL APIs on AWS Lambda
+                          and AppSync in Node.js and TypeScript, over DynamoDB,
+                          OpenSearch and Neo4j.</li>
+                          <li>Shipped Editable Shared Lists <strong>end to end</strong>: 15 API
+                          and 28 web pull requests over five releases, with
                           authorisation enforced in the API.</li>
-                          <li>Deliver features <strong>end to end</strong>, from OpenSearch index
-                          mappings to the Next.js UI: moved advanced people
-                          search onto a new engine across four repositories.</li>
-                          <li>Infrastructure in <strong>AWS CDK</strong>: KMS-encrypted S3,
-                          per-account SFTP access, Aurora Serverless v2
-                          PostgreSQL, SQS queues on customer-managed keys.</li>
-                          <li>Run production releases across three backend services, 13 in four
-                          weeks, with Jest and a 559-scenario BDD acceptance
-                          suite as required merge checks.</li>
-                          <li>React and Next.js: retired the legacy chart estate, 103,000 lines
-                          removed, and took the home page from <strong>38 to 88
-                          on mobile Lighthouse</strong>.</li>
+                          <li>Moved advanced people search onto a new engine across four
+                          repositories, from OpenSearch index mappings to the
+                          Next.js UI.</li>
+                          <li>Found eight unencrypted queues where a security ticket listed
+                          four, and moved all of them to customer-managed
+                          <strong>KMS</strong> keys in production.</li>
+                          <li>Wrote <strong>AWS CDK</strong> stacks for Aurora Serverless v2
+                          PostgreSQL that pauses at zero (867 tests, 100%
+                          coverage), per-account SFTP access and KMS-encrypted
+                          S3.</li>
+                          <li class="except-print">13 production releases in four weeks across three backend
+                          services, after making Jest and a 559-scenario BDD
+                          acceptance suite required merge checks.</li>
                         </ul>
                       </li>
                       <li>
@@ -324,7 +332,7 @@
                         <ul>
                           <li class="details">
                             <input type="checkbox" id="project-2" />
-                            <label for="project-2" class="summary">Diversity-in-tech school; I teach React internals by building a React-like framework in plain JavaScript</label>
+                            <label for="project-2" class="summary">Diversity-in-tech school; teach React internals by building a React-like framework in plain JavaScript</label>
                             <div class="labels">
                               <a rel="external" class="label" href="https://www.typescriptlang.org/" target="_blank">typescript</a>
                               <a rel="external" class="label" href="https://github.com/facebook/react" target="_blank">react</a>
@@ -372,23 +380,35 @@
                       <strong><a href="https://altrata.com/" rel="external" target="_blank">Altrata</a></strong>
                     </p>
                     <ul>
-                      <li>Own <strong>pathfinder-charts</strong>, the package rendering
-                      relationship graphs across the web UI and generated
-                      reports, ~900 TypeScript files; re-engineered it from SVG
-                      to <strong>pure CSS</strong>. Also built the product's
-                      advanced search.</li>
-                      <li>Front-end architecture: the repo-wide <strong>fetch-seam</strong>
-                      data-layer convention, two shared packages, the design
-                      system; test estate on Vitest, Playwright and Chromatic;
-                      <strong>WCAG 2.1 AA</strong> enforced by axe-core in CI.</li>
-                      <li>Next.js <strong>Cache Components</strong> (PPR) across three
-                      applications, route by route: <strong>TTFB down 50%, LCP
-                      down 20%</strong>, route compute down 40%.</li>
-                      <li>AI-assisted development: the repository-level
-                      <strong>AGENTS.md</strong>, production pull requests
-                      through <strong>Claude Code</strong>, an LLM feature
-                      prototyped on <strong>Vercel AI SDK v6</strong>.</li>
-                      <li>Features from technical discovery to production support and incident
+                      <li><strong>531 merged pull requests in FY26</strong>, nearly a quarter
+                      of all developer merges in the monorepo; 2.5-hour median
+                      time to merge, none reverted (annual review: Exceeds
+                      Expectations).</li>
+                      <li>Took the home page from <strong>38 to 88 on mobile
+                      Lighthouse</strong>, LCP 7.3 s to 2.1 s, in an epic
+                      raised the evening the problem was found.</li>
+                      <li>Own <strong>pathfinder-charts</strong>, the ~900-file TypeScript
+                      package behind relationship graphs in the web UI and
+                      reports; rebuilt it from SVG to <strong>pure CSS</strong>
+                      and retired the legacy chart estate, 103,000 lines.</li>
+                      <li class="except-print">Fixed a production-wide Pathfinder failure the day Customer Support
+                      reported it, then hardened every path-fetching utility
+                      and added 520 lines of regression tests.</li>
+                      <li>Set front-end architecture: the repo-wide
+                      <strong>fetch-seam</strong> data-layer convention, two
+                      shared packages, the design system; Vitest, Playwright
+                      and Chromatic tests; <strong>WCAG 2.1 AA</strong>
+                      enforced by axe-core in CI.</li>
+                      <li class="except-print">Built the product's advanced search, writing most of its
+                      pull requests in 2024 and 2025.</li>
+                      <li>Cut <strong>TTFB 50% and LCP 20%</strong>, and route compute 40%,
+                      by rolling Next.js <strong>Cache Components</strong> (PPR)
+                      across three applications, route by route.</li>
+                      <li class="except-print">Top contributor to the repo's agent docs, with an audit script in
+                      CI; ships production pull requests through
+                      <strong>Claude Code</strong> and prototyped an LLM feature
+                      on <strong>Vercel AI SDK v6</strong>.</li>
+                      <li class="except-print">Features from technical discovery to production support and incident
                       response with Datadog, in an agile, cross-functional team.</li>
                       <li class="except-print">Contributed across <strong>16 Next.js applications and
                       57 shared packages serving 3,300+ enterprise
@@ -429,7 +449,7 @@
                     <ul>
                       <li>Migrated a CoffeeScript
                         <span class="emoji">☕</span> front end to React, Redux and
-                        Hooks over two years, against REST APIs &mdash; the
+                        Hooks over two years, against REST APIs; the
                         longest engagement before Altrata</li>
                     </ul>
                   </li>
@@ -455,8 +475,8 @@
                           <img alt="agrichain" class="logo" src="assets/images/agrichain.png" height="20" width="39" /></a></strong>
                     </p>
                     <ul>
-                      <li>Built, tested and deployed web applications
-                        <span class="emoji">🌽</span> end to end &mdash; ASP.NET,
+                      <li>Shipped web applications
+                        <span class="emoji">🌽</span> end to end, tested and deployed, in ASP.NET,
                         SQL, Leaflet and vanilla JavaScript</li>
                     </ul>
                   </li>
@@ -468,7 +488,7 @@
                           <img alt="softcom" class="logo" src="assets/images/softcom.png" height="20" width="31" /></a></strong>
                     </p>
                     <ul>
-                      <li>Built internal applications supporting a manufacturing
+                      <li>Wrote internal applications supporting a manufacturing
                         process in PHP, MySQL, JavaScript, HTML and CSS</li>
                       <li class="except-print personal">CMS Joomla, WordPress, Bitrix
                         <span class="pig"
