@@ -35,6 +35,8 @@ const links = {
   opensearch: { text: "OpenSearch", url: "https://opensearch.org/" },
   postgresql: { text: "PostgreSQL", url: "https://www.postgresql.org/" },
   cdk: { text: "AWS CDK", url: "https://aws.amazon.com/cdk/" },
+  neo4j: { text: "Neo4j", url: "https://neo4j.com/" },
+  mcp: { text: "MCP", url: "https://modelcontextprotocol.io/" },
 };
 
 // The UK number is the only one shown. The Ukrainian one is kept as a fact but
@@ -72,7 +74,7 @@ module.exports = {
     // {{experience}} is filled in by the renderer from dates.experienceStart,
     // so the years are counted in one place and never drift from the intro.
     ogDescription:
-      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web, nearly four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 25,000-commit Turborepo monorepo of 16 Next.js apps and 57 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and CDK infrastructure.",
+      "Senior full-stack engineer, UK-based and frontend-led, with {{experience}} building for the web, four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 31,000-commit Turborepo monorepo of 16 Next.js apps and 58 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and Neo4j, CDK infrastructure and an MCP server.",
     themeColor: "#ffffff",
     tileColor: "#ffffff",
     accent: "midnightblue",
@@ -169,16 +171,16 @@ module.exports = {
     // and at what scale, the third what is owned. A single 34-word opener made
     // the reader parse all three at once.
     statement: `Senior full-stack engineer, UK-based, with {{experience}}
-                      building for the web, nearly four of them at
+                      building for the web, four of them at
                       <strong>Altrata</strong>, where an internal selection
                       moved the role from front end to full stack in October
                       2026. Took the web app's home page from 38 to 88 on
-                      mobile Lighthouse, then merged 87 pull requests across
-                      six backend services in ten weeks. Front end: React,
-                      Next.js and TypeScript, with architecture, data
+                      mobile Lighthouse, then merged 132 pull requests across
+                      eight backend services in fifteen weeks. Front end:
+                      React, Next.js and TypeScript, with architecture, data
                       visualisation and performance. Back end: GraphQL APIs on
-                      AWS Lambda, DynamoDB, OpenSearch and CDK, with
-                      AI-assisted development throughout.`,
+                      AWS Lambda, DynamoDB, OpenSearch, Neo4j and CDK, and an
+                      MCP server, with AI-assisted development throughout.`,
     // Kept behind the personal toggle: it is the character of the site, but on
     // a CV — and on the page a recruiter opens — it blurs the positioning.
     footnote: {
@@ -211,7 +213,7 @@ module.exports = {
           sameAsEngagement: true,
           product: "Altrata",
           summary:
-            "TypeScript, Node.js, AWS Lambda, AppSync GraphQL, DynamoDB, OpenSearch, AWS CDK, React, Next.js",
+            "TypeScript, Node.js, AWS Lambda, AppSync GraphQL, DynamoDB, OpenSearch, Neo4j, AWS CDK, React, Next.js",
           stack: [
             "typescript",
             "nodejs",
@@ -220,22 +222,36 @@ module.exports = {
             "graphql",
             "dynamodb",
             "opensearch",
+            "neo4j",
             "postgresql",
             "cdk",
+            "mcp",
             "react",
             "nextjs",
           ],
           bullets: [
-            `<strong>87 merged pull requests in six backend services</strong>
+            `<strong>132 merged pull requests in eight backend services</strong>
                           since mid-September 2026: GraphQL APIs on AWS Lambda
                           and AppSync in Node.js and TypeScript, over DynamoDB,
                           OpenSearch and Neo4j.`,
-            `Shipped Editable Shared Lists <strong>end to end</strong>: 15 API
-                          and 28 web pull requests over five releases, with
-                          authorisation enforced in the API.`,
-            `Moved advanced people search onto a new engine across four
+            `Led the Pathfinder redesign <strong>end to end</strong>: 56
+                          tickets from plan to done in four weeks behind a
+                          feature flag, with the path scoring, counts and
+                          paging it needed in the Neo4j-backed Relationships
+                          API.`,
+            `Built interactive <strong>MCP</strong> widgets for the company's
+                          AI-assistant server: connection paths drawn in the
+                          chat, switched on per account by feature flag, with
+                          browser tests and LLM evals in the pipeline.`,
+            `Shipped Editable Shared Lists <strong>end to end</strong>: 16 API
+                          and 32 web pull requests, authorisation enforced in
+                          the API.`,
+            {
+              exceptPrint: true,
+              html: `Moved advanced people search onto a new engine across four
                           repositories, from OpenSearch index mappings to the
                           Next.js UI.`,
+            },
             `Found eight unencrypted queues where a security ticket listed
                           four, and moved all of them to customer-managed
                           <strong>KMS</strong> keys in production.`,
@@ -245,9 +261,30 @@ module.exports = {
                           S3.`,
             {
               exceptPrint: true,
-              html: `13 production releases in four weeks across three backend
+              html: `17 production releases in nine weeks across four backend
                           services, after making Jest and a 559-scenario BDD
                           acceptance suite required merge checks.`,
+            },
+            {
+              exceptPrint: true,
+              html: `Removed a React hydration error that only showed under load
+                          (30 failing tests to none) and cut client re-renders
+                          of streamed boundaries from 315 of 421 tests to 3,
+                          choosing the fix by paired measurements on preview
+                          deployments.`,
+            },
+            {
+              exceptPrint: true,
+              html: `Planned the Advanced Search redesign and merged 40 pull
+                          requests for it in two weeks, after a one-day spike
+                          that measured what the API could not yet do.`,
+            },
+            {
+              exceptPrint: true,
+              html: `Published a second-model code review plugin for
+                          <strong>Claude Code</strong> in the company's agent
+                          toolkit, and a mutation-testing skill that found
+                          surviving mutants under 100% coverage.`,
             },
           ],
         },
@@ -310,7 +347,7 @@ module.exports = {
           `Took the home page from <strong>38 to 88 on mobile
                       Lighthouse</strong>, LCP 7.3 s to 2.1 s, in an epic
                       raised the evening the problem was found.`,
-          `Own <strong>pathfinder-charts</strong>, the ~900-file TypeScript
+          `Own <strong>pathfinder-charts</strong>, the ~600-file TypeScript
                       package behind relationship graphs in the web UI and
                       reports; rebuilt it from SVG to <strong>pure CSS</strong>
                       and retired the legacy chart estate, 103,000 lines.`,
@@ -363,9 +400,9 @@ module.exports = {
           {
             exceptPrint: true,
             html: `Contributed across <strong>16 Next.js applications and
-                      57 shared packages serving 3,300+ enterprise
+                      58 shared packages serving 3,300+ enterprise
                       clients</strong> &mdash; one of the monorepo's most
-                      active contributors, with 2,757 of its ~25,000
+                      active contributors, with 4,304 of its ~31,500
                       commits, second of ~40 engineers.`,
           },
         ],
@@ -656,6 +693,8 @@ module.exports = {
         { tag: "GitHub Copilot", className: "nowrap tag" },
         { tag: "Cursor" },
         { tag: "Vercel AI SDK", className: "nowrap tag" },
+        { tag: "MCP servers", className: "nowrap tag" },
+        { tag: "LLM evals", className: "nowrap tag" },
       ],
     },
     {
