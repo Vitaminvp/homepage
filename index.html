@@ -11,7 +11,7 @@
     <meta name="subject" content="Senior Full Stack Engineer / Senior Frontend Engineer CV" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#ffffff" />
-    <meta property="og:description" content="Senior full-stack engineer, UK-based and frontend-led, with more than 9 years building for the web, nearly four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 25,000-commit Turborepo monorepo of 16 Next.js apps and 57 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and CDK infrastructure." />
+    <meta property="og:description" content="Senior full-stack engineer, UK-based and frontend-led, with more than 9 years building for the web, four of them at Altrata, a B2B data-intelligence business serving 3,300+ enterprise clients. I own front-end architecture and standards on a 31,000-commit Turborepo monorepo of 16 Next.js apps and 58 shared packages, and since September 2026 deliver across the stack: GraphQL APIs on AWS Lambda, DynamoDB, OpenSearch and Neo4j, CDK infrastructure and an MCP server." />
     <link rel="apple-touch-icon" sizes="57x57" href="./assets/icons/apple-icon-57x57.png" />
     <link rel="apple-touch-icon" sizes="60x60" href="./assets/icons/apple-icon-60x60.png" />
     <link rel="apple-touch-icon" sizes="72x72" href="./assets/icons/apple-icon-72x72.png" />
@@ -236,16 +236,16 @@
                   <div class="sixteen wide column">
                     <p>
                       Senior full-stack engineer, UK-based, with <span id="experience">more than 9 years </span>
-                      building for the web, nearly four of them at
+                      building for the web, four of them at
                       <strong>Altrata</strong>, where an internal selection
                       moved the role from front end to full stack in October
                       2026. Took the web app's home page from 38 to 88 on
-                      mobile Lighthouse, then merged 87 pull requests across
-                      six backend services in ten weeks. Front end: React,
-                      Next.js and TypeScript, with architecture, data
+                      mobile Lighthouse, then merged 132 pull requests across
+                      eight backend services in fifteen weeks. Front end:
+                      React, Next.js and TypeScript, with architecture, data
                       visualisation and performance. Back end: GraphQL APIs on
-                      AWS Lambda, DynamoDB, OpenSearch and CDK, with
-                      AI-assisted development throughout.<strong style="margin-left: 0.0625em" class="except-print personal">*</strong>
+                      AWS Lambda, DynamoDB, OpenSearch, Neo4j and CDK, and an
+                      MCP server, with AI-assisted development throughout.<strong style="margin-left: 0.0625em" class="except-print personal">*</strong>
                     </p>
                   </div>
                   <div class="sixteen wide column except-print personal">
@@ -287,7 +287,7 @@
                         <ul>
                           <li class="details">
                             <input type="checkbox" id="project-1" />
-                            <label for="project-1" class="summary">TypeScript, Node.js, AWS Lambda, AppSync GraphQL, DynamoDB, OpenSearch, AWS CDK, React, Next.js</label>
+                            <label for="project-1" class="summary">TypeScript, Node.js, AWS Lambda, AppSync GraphQL, DynamoDB, OpenSearch, Neo4j, AWS CDK, React, Next.js</label>
                             <div class="labels">
                               <a rel="external" class="label" href="https://www.typescriptlang.org/" target="_blank">typescript</a>
                               <a rel="external" class="label" href="https://nodejs.org/" target="_blank">Node.js</a>
@@ -296,20 +296,31 @@
                               <a rel="external" class="label" href="https://graphql.org/" target="_blank">graphql</a>
                               <a rel="external" class="label" href="https://aws.amazon.com/dynamodb/" target="_blank">DynamoDB</a>
                               <a rel="external" class="label" href="https://opensearch.org/" target="_blank">OpenSearch</a>
+                              <a rel="external" class="label" href="https://neo4j.com/" target="_blank">Neo4j</a>
                               <a rel="external" class="label" href="https://www.postgresql.org/" target="_blank">PostgreSQL</a>
                               <a rel="external" class="label" href="https://aws.amazon.com/cdk/" target="_blank">AWS CDK</a>
+                              <a rel="external" class="label" href="https://modelcontextprotocol.io/" target="_blank">MCP</a>
                               <a rel="external" class="label" href="https://github.com/facebook/react" target="_blank">react</a>
                               <a rel="external" class="label" href="https://nextjs.org/" target="_blank">Next.js</a>
                             </div>
                           </li>
-                          <li><strong>87 merged pull requests in six backend services</strong>
+                          <li><strong>132 merged pull requests in eight backend services</strong>
                           since mid-September 2026: GraphQL APIs on AWS Lambda
                           and AppSync in Node.js and TypeScript, over DynamoDB,
                           OpenSearch and Neo4j.</li>
-                          <li>Shipped Editable Shared Lists <strong>end to end</strong>: 15 API
-                          and 28 web pull requests over five releases, with
-                          authorisation enforced in the API.</li>
-                          <li>Moved advanced people search onto a new engine across four
+                          <li>Led the Pathfinder redesign <strong>end to end</strong>: 56
+                          tickets from plan to done in four weeks behind a
+                          feature flag, with the path scoring, counts and
+                          paging it needed in the Neo4j-backed Relationships
+                          API.</li>
+                          <li>Built interactive <strong>MCP</strong> widgets for the company's
+                          AI-assistant server: connection paths drawn in the
+                          chat, switched on per account by feature flag, with
+                          browser tests and LLM evals in the pipeline.</li>
+                          <li>Shipped Editable Shared Lists <strong>end to end</strong>: 16 API
+                          and 32 web pull requests, authorisation enforced in
+                          the API.</li>
+                          <li class="except-print">Moved advanced people search onto a new engine across four
                           repositories, from OpenSearch index mappings to the
                           Next.js UI.</li>
                           <li>Found eight unencrypted queues where a security ticket listed
@@ -319,9 +330,21 @@
                           PostgreSQL that pauses at zero (867 tests, 100%
                           coverage), per-account SFTP access and KMS-encrypted
                           S3.</li>
-                          <li class="except-print">13 production releases in four weeks across three backend
+                          <li class="except-print">17 production releases in nine weeks across four backend
                           services, after making Jest and a 559-scenario BDD
                           acceptance suite required merge checks.</li>
+                          <li class="except-print">Removed a React hydration error that only showed under load
+                          (30 failing tests to none) and cut client re-renders
+                          of streamed boundaries from 315 of 421 tests to 3,
+                          choosing the fix by paired measurements on preview
+                          deployments.</li>
+                          <li class="except-print">Planned the Advanced Search redesign and merged 40 pull
+                          requests for it in two weeks, after a one-day spike
+                          that measured what the API could not yet do.</li>
+                          <li class="except-print">Published a second-model code review plugin for
+                          <strong>Claude Code</strong> in the company's agent
+                          toolkit, and a mutation-testing skill that found
+                          surviving mutants under 100% coverage.</li>
                         </ul>
                       </li>
                       <li>
@@ -387,7 +410,7 @@
                       <li>Took the home page from <strong>38 to 88 on mobile
                       Lighthouse</strong>, LCP 7.3 s to 2.1 s, in an epic
                       raised the evening the problem was found.</li>
-                      <li>Own <strong>pathfinder-charts</strong>, the ~900-file TypeScript
+                      <li>Own <strong>pathfinder-charts</strong>, the ~600-file TypeScript
                       package behind relationship graphs in the web UI and
                       reports; rebuilt it from SVG to <strong>pure CSS</strong>
                       and retired the legacy chart estate, 103,000 lines.</li>
@@ -411,9 +434,9 @@
                       <li class="except-print">Features from technical discovery to production support and incident
                       response with Datadog, in an agile, cross-functional team.</li>
                       <li class="except-print">Contributed across <strong>16 Next.js applications and
-                      57 shared packages serving 3,300+ enterprise
+                      58 shared packages serving 3,300+ enterprise
                       clients</strong> &mdash; one of the monorepo's most
-                      active contributors, with 2,757 of its ~25,000
+                      active contributors, with 4,304 of its ~31,500
                       commits, second of ~40 engineers.</li>
                     </ul>
                   </li>
@@ -657,6 +680,8 @@
                     <span class="nowrap tag">GitHub Copilot</span>
                     <span class="tag">Cursor</span>
                     <span class="nowrap tag">Vercel AI SDK</span>
+                    <span class="nowrap tag">MCP servers</span>
+                    <span class="nowrap tag">LLM evals</span>
                   </p>
                 </section>
                 <section class="except-print personal">
